@@ -1,0 +1,6 @@
+{
+  "name": "SKY HOPPER",
+  "description": "A vibrant, original 2D endless-flying arcade game with smooth physics, handcrafted sky visuals, and procedural sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
